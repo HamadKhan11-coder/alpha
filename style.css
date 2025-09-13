@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h2 {
+  background-color: gray;
+  margin-bottom: 10px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+  background-image: url(images.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: black;
+  color: white;
+  padding: 8px;
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+header {
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.header img {
+  border-radius: 10px;
+}
+
+/* Nav as inline-block with width */
+nav {
+  display: inline-block;
+  width: 80%;
+  vertical-align: middle;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Commenting li styling (if any) */
+/* nav li {
+   background: #eee;
+} */
+
+nav a {
+  color: white;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+/* Descendant selector for nav image */
+nav img {
+  width: 10%;
+  height: auto;
+}
+
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: gray;
+}
+
+/* Grid styling */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 40%);
+  justify-content: space-evenly;
+  align-items: start;
+  row-gap: 20px;
+  column-gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Flex styling */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.flex img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+#about-m p {
+  color: white;
+}
